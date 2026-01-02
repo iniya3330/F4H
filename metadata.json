@@ -1,0 +1,8 @@
+{
+  "name": "F4H - AI Medical Crowdfunding",
+  "description": "A zero-fee medical crowdfunding platform that uses AI to accelerate fundraising, provides emergency reserve advances, and helps patients find relevant government medical schemes.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
